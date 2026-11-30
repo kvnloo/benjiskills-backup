@@ -1,0 +1,4 @@
+[
+{"id":6623763409,"issue":5,"user":"benjitaylor","created_at":"2026-11-04T05:55:44Z","updated_at":"2026-11-04T05:55:44Z","html_url":"https://github.com/benjitaylor/skills/issues/5#issuecomment-6623763409","body":"Thanks for this, great write-up. Fixed in 1.1.0 the way you suggested: film.mjs now keeps the higher exit code, so a failed gate exits 1 and an incomplete film still exits 2."},
+{"id":6648960682,"issue":6,"user":"benjitaylor","created_at":"2026-11-05T03:34:28Z","updated_at":"2026-11-05T03:34:28Z","html_url":"https://github.com/benjitaylor/skills/issues/6#issuecomment-6648960682","body":"Thanks, great report. Shipped your fix in 1.1.1, plus the same loop in the viewer page's own scrollbar."}
+]
